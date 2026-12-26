@@ -1,0 +1,7 @@
+All 16384 entries equal the independent minimax scores.
+(31, 32, 63) Windsor 14 Luca 112 margin 98
+(63, 64, 127) Windsor 20 Luca 234 margin 214
+(63, 128, 191) Windsor 19 Luca 363 margin 344
+Luca takes 127 forced reply 1 new state [63, 64, 127] optimal total for Windsor 21
+Luca takes 126 forced reply 2 new state [63, 65, 126] optimal total for Windsor 19
+Both complete move lists checked.

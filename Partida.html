@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Candy Nim · El caramelo que conviene dejar</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f5ef;color:#162f32;font:17px/1.5 system-ui,sans-serif;margin:0}main{max-width:950px;margin:auto;padding:34px 22px 65px}
+h1,h2{font-family:Georgia,serif;line-height:1.04;font-weight:500;letter-spacing:-.03em}h1{font-size:clamp(34px,6vw,63px);max-width:800px;margin:15px 0}h2{font-size:30px}
+header{font-weight:bold;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#206965}
+p{max-width:770px}a{color:#145853}section{display:grid;grid-template-columns:1fr 1fr;gap:15px}article{--ink:#90411d;border-top:5px solid var(--ink);background:white;padding:18px;border-radius:4px}article+article{--ink:#046759}article b{color:var(--ink)}.total{font-size:34px;display:block;font-weight:700;letter-spacing:-.04em}
+.pill{display:inline-block;background:#e6eeed;padding:4px 10px;border-radius:6px;white-space:nowrap;font-weight:600}small{display:block;color:#546365}.track{background:#f2eee8;height:9px;margin:7px 0 15px}.track div{background:var(--ink);height:9px}summary{cursor:pointer;color:#115e57;font-weight:600}details{border-bottom:1px solid #b1c6c3;padding:16px 0}table{width:100%;border-collapse:collapse;font-size:15px;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:9px 5px;border-bottom:1px solid #e6eeed}th{font-size:13px}th:first-child,td:first-child{text-align:left}.fin{padding:13px 15px;background:#d8ece6;border-radius:5px}.fin b{color:#05594c}
+@media(max-width:640px){section{grid-template-columns:1fr}main{padding:22px 14px}table{font-size:14px}th,td{padding:8px 2px}}
+</style>
+<main><header>Teoría de juegos &nbsp; / &nbsp; Candy Nim</header>
+<h1>¿Cogerías 127 caramelos si pudieras llevarte 126?</h1>
+<p>Hay tres montones de <span class="pill">63 · 128 · 191</span> caramelos. En cada jugada eliges un montón y retiras tantos como quieras, al menos uno. Gana quien se lleva el último. Además, cada jugador intenta llevarse todos los caramelos posibles sin sacrificar la victoria.</p>
+<p>Te toca empezar. Si tu rival juega bien, ya tiene la victoria asegurada. ¿Cómo puedes quedarte con la mayor parte de los 382 caramelos?</p>
+<section><article><b>A &nbsp;·&nbsp; Coges 127</b><p>Tu rival se lleva uno. En la siguiente ronda puedes obligarle a aceptar otros ocho.</p><small>Tu rival lleva</small><b class="total">1 + 8 = 9</b><div class="track"><div style="width:90%"></div></div><small>Quedan tres montones de</small><strong>7 · 56 · 63</strong></article>
+<article><b>B &nbsp;·&nbsp; Coges 126</b><p>Tu rival se lleva dos. Después puedes forzar cuatro respuestas que suman solo cinco.</p><small>Tu rival lleva</small><b class="total">2 + 1 + 1 + 1 + 2 = 7</b><div class="track"><div style="width:70%"></div></div><small>Quedan tres montones de</small><strong>7 · 56 · 63</strong></article></section>
+<p class="fin"><b>La clave es que volvéis a la misma posición.</b> Te toca jugar en ambos casos. Con la segunda ruta ya llevas dos caramelos más. A partir de aquí puedes copiar exactamente el mismo final.</p>
+<details open><summary>Ver las jugadas hasta el reencuentro</summary>
+<p>En cada casilla se indica el tamaño del montón antes y después de coger caramelos. Al terminar la ronda reordenamos los tres montones de menor a mayor.</p>
+<table><thead><tr><th>Ruta</th><th>Tú</th><th>Rival</th><th>Montones restantes</th></tr></thead><tbody>
+<tr><td>A1</td><td>191 → 64</td><td>128 → 127</td><td>63 · 64 · 127</td></tr>
+<tr><td>A2</td><td>127 → 7</td><td>64 → 56</td><td>7 · 56 · 63</td></tr>
+<tr><td>B1</td><td>191 → 65</td><td>128 → 126</td><td>63 · 65 · 126</td></tr>
+<tr><td>B2</td><td>63 → 60</td><td>126 → 125</td><td>60 · 65 · 125</td></tr>
+<tr><td>B3</td><td>125 → 122</td><td>60 → 59</td><td>59 · 65 · 122</td></tr>
+<tr><td>B4</td><td>59 → 56</td><td>122 → 121</td><td>56 · 65 · 121</td></tr>
+<tr><td>B5</td><td>121 → 7</td><td>65 → 63</td><td>7 · 56 · 63</td></tr>
+</tbody></table></details>
+<details><summary>¿Podría el rival elegir otra respuesta?</summary><p>Para conservar la victoria debe dejar tres montones que, escritos en binario, tengan un número par de unos en cada columna. Esta es la regla de Nim conocida como XOR cero.</p><p>Después de que cojas 126, quedan 63, 128 y 65. Si tu rival toca el montón de 63 tendría que subirlo a 193. Si elige el de 65 tendría que subirlo a 191. Solo puede reducir el de 128 a 126. Esa comprobación se repite en toda la ruta.</p></details>
+<h2>Lo que convierte la partida en una prueba</h2>
+<p>Una partida mejor que otra deja abierta una duda. ¿Y si, tras empezar cogiendo 127, existiera una continuación mejor? La prueba en Lean establece que después de esa primera ronda tu rival acabará llevándose como mínimo otros 20. Eso suma al menos 21. Con la ruta B puedes limitarlo a 19.</p>
+<p>Con juego óptimo después de cada apertura, el reparto final es <b>361 a 21</b> frente a <b>363 a 19</b>. El ganador sigue siendo tu rival. La mejora está en tu premio de consolación.</p>
+<p>La <a href="https://library.slmath.org/books/Book71/files/GONC6-17.pdf#page=8">estrategia fractal del artículo</a> exige abrir con la ruta A. Basta esta partida para refutar que siempre sea óptima. La prueba funciona además para infinitos tamaños.</p>
+<small>David Díaz Merino · Candy Nim v1.0 · La verificación matemática y la revisión de antecedentes son independientes.</small></main></html>

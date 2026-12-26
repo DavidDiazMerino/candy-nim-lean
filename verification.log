@@ -1,0 +1,15 @@
+Lean (version 4.37.0, aarch64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Checking Table
+replaying Table
+Checking Game
+replaying Game
+Checking Routes
+replaying Routes
+Checking Bounds
+replaying Bounds
+Checking Results
+'Candy.unique_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candy.remark53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candy.fractalCounterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Results
+Kernel replay OK

@@ -1,0 +1,33 @@
+import Game
+namespace Candy
+theorem route31 : Run true 31 32 63 14 :=
+  (Run.turn (u:=31) (v:=32) (w:=63) (x:=28) (y:=3) rfl rfl (by decide) (by decide) (by decide)
+    (Run.swap (Run.flip (Run.swap (Run.turn (u:=3) (v:=28) (w:=31) (x:=27) (y:=24) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=24) (w:=27) (x:=23) (y:=20) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=20) (w:=23) (x:=19) (y:=16) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=16) (w:=19) (x:=15) (y:=12) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=12) (w:=15) (x:=11) (y:=8) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=8) (w:=11) (x:=7) (y:=4) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=3) (v:=4) (w:=7) (x:=2) (y:=1) rfl rfl (by decide) (by decide) (by decide)
+    (Run.swap (Run.flip (Run.swap (Run.turn (u:=1) (v:=2) (w:=3) (x:=1) (y:=0) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.swap (Run.turn (u:=0) (v:=1) (w:=1) (x:=0) (y:=0) rfl rfl (by decide) (by decide) (by decide)
+    Run.done))))))))))))))))))))))))
+theorem route63 : Run true 63 128 191 19 :=
+  (Run.turn (u:=63) (v:=128) (w:=191) (x:=126) (y:=65) rfl rfl (by decide) (by decide) (by decide)
+    (Run.swap (Run.flip (Run.swap (Run.turn (u:=65) (v:=126) (w:=63) (x:=125) (y:=60) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=65) (v:=60) (w:=125) (x:=59) (y:=122) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=65) (v:=122) (w:=59) (x:=121) (y:=56) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.swap (Run.turn (u:=56) (v:=65) (w:=121) (x:=63) (y:=7) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.swap (Run.turn (u:=7) (v:=56) (w:=63) (x:=55) (y:=48) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=48) (w:=55) (x:=47) (y:=40) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=40) (w:=47) (x:=39) (y:=32) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=32) (w:=39) (x:=31) (y:=24) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=24) (w:=31) (x:=23) (y:=16) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=16) (w:=23) (x:=15) (y:=8) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=7) (v:=8) (w:=15) (x:=6) (y:=1) rfl rfl (by decide) (by decide) (by decide)
+    (Run.swap (Run.flip (Run.swap (Run.turn (u:=1) (v:=6) (w:=7) (x:=5) (y:=4) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=1) (v:=4) (w:=5) (x:=3) (y:=2) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.turn (u:=1) (v:=2) (w:=3) (x:=1) (y:=0) rfl rfl (by decide) (by decide) (by decide)
+    (Run.flip (Run.swap (Run.turn (u:=0) (v:=1) (w:=1) (x:=0) (y:=0) rfl rfl (by decide) (by decide) (by decide)
+    Run.done))))))))))))))))))))))))))))))))))))))
+end Candy

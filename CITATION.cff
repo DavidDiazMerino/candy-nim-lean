@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research note and the accompanying verification files."
+title: "Two conjectures on three-pile Candy Nim"
+authors:
+  - family-names: "Díaz Merino"
+    given-names: "David"
+version: "1.0"
+repository-code: "https://github.com/DavidDiazMerino/candy-nim-lean"
+url: "https://github.com/DavidDiazMerino/candy-nim-lean/releases/tag/v1.0"
