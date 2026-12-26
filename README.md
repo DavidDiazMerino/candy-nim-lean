@@ -57,4 +57,4 @@ The optional manuscript build uses `python3 paper.py` with ReportLab 4.1.0 and D
 
 The [2018 preprint](https://arxiv.org/abs/1805.07019) uses different numbering. This note uses the published chapter. A search of the chapter's citations, OpenAlex, DataCite and public web results found no prior answer to these specific questions. This is a preprint without a claim of priority or independent peer review.
 
-OpenAI Codex assisted with the literature search, mathematical arguments, implementation, Lean formalization, verification and writing.
+OpenAI Codex assisted with the literature search, mathematical arguments, implementation, Lean formalization, verification and writing. The paper and accompanying original materials are available under [CC BY 4.0](LICENSE.md).
